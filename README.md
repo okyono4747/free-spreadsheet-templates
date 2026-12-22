@@ -6,30 +6,30 @@ Twelve spreadsheet templates with plain formulas: no macros, no scripts, no sign
 
 ### Home and money
 
-| Template | What it does | Guide |
+| Template | What it does | Download |
 | --- | --- | --- |
-| [Habit tracker](templates/habit-tracker-template.xlsx) | Mark each day with an x. Your current streak, best streak and days done each week are counted for you. | [How it works](https://papercells.pages.dev/habit-tracker-google-sheets) · [formulas](FORMULAS.md#habit-tracker) |
-| [Meal plan and grocery list](templates/grocery-list-template.xlsx) | Choose meals for the week and get one grocery list with the amounts added up. | [How it works](https://papercells.pages.dev/automatic-grocery-list-google-sheets) · [formulas](FORMULAS.md#meal-plan-and-grocery-list) |
-| [Monthly budget](templates/monthly-budget-template.xlsx) | Log your spending and see what is left in each category, with a view of the year. | [How it works](https://papercells.pages.dev/monthly-budget-google-sheets) · [formulas](FORMULAS.md#monthly-budget) |
-| [Biweekly paycheck budget](templates/biweekly-paycheck-template.xlsx) | See which paycheck covers which bill, and which months have three paychecks. | [How it works](https://papercells.pages.dev/3-paycheck-months-2027) · [formulas](FORMULAS.md#biweekly-paycheck-budget) |
-| [Debt payoff: snowball and avalanche](templates/debt-payoff-template.xlsx) | Compare two ways to pay off up to four debts, month by month. | [How it works](https://papercells.pages.dev/debt-snowball-vs-avalanche) · [formulas](FORMULAS.md#debt-payoff-snowball-and-avalanche) |
-| [Wedding budget](templates/wedding-budget-template.xlsx) | Split a total over nine categories and track what each supplier is still owed. | [How it works](https://papercells.pages.dev/wedding-budget-split) · [formulas](FORMULAS.md#wedding-budget) |
-| [Home renovation budget](templates/home-renovation-budget-template.xlsx) | Jobs, quotes, extras and contractor payments, with what is overdue or due soon. | [How it works](https://papercells.pages.dev/home-renovation-budget-google-sheets) · [formulas](FORMULAS.md#home-renovation-budget) |
+| [Habit tracker](guides/habit-tracker-google-sheets.md) | Mark each day with an x. Your current streak, best streak and days done each week are counted for you. | [.xlsx](templates/habit-tracker-template.xlsx) |
+| [Meal plan and grocery list](guides/meal-plan-grocery-list-google-sheets.md) | Choose meals for the week and get one grocery list with the amounts added up. | [.xlsx](templates/grocery-list-template.xlsx) |
+| [Monthly budget](guides/monthly-budget-google-sheets.md) | Log your spending and see what is left in each category, with a view of the year. | [.xlsx](templates/monthly-budget-template.xlsx) |
+| [Biweekly paycheck budget](guides/biweekly-paycheck-budget-google-sheets.md) | See which paycheck covers which bill, and which months have three paychecks. | [.xlsx](templates/biweekly-paycheck-template.xlsx) |
+| [Debt payoff: snowball and avalanche](guides/debt-snowball-avalanche-spreadsheet.md) | Compare two ways to pay off up to four debts, month by month. | [.xlsx](templates/debt-payoff-template.xlsx) |
+| [Wedding budget](guides/wedding-budget-google-sheets.md) | Split a total over nine categories and track what each supplier is still owed. | [.xlsx](templates/wedding-budget-template.xlsx) |
+| [Home renovation budget](guides/home-renovation-budget-google-sheets.md) | Jobs, quotes, extras and contractor payments, with what is overdue or due soon. | [.xlsx](templates/home-renovation-budget-template.xlsx) |
 
 ### Small business
 
-| Template | What it does | Guide |
+| Template | What it does | Download |
 | --- | --- | --- |
-| [Invoice tracker](templates/invoice-tracker-template.xlsx) | See which invoices are paid, part paid or overdue, and what each customer owes. | [How it works](https://papercells.pages.dev/invoice-tracker-google-sheets) · [formulas](FORMULAS.md#invoice-tracker) |
-| [Profit and loss](templates/profit-and-loss-template.xlsx) | Turn a simple log into a monthly profit and loss statement. | [How it works](https://papercells.pages.dev/how-to-read-a-profit-and-loss-statement) · [formulas](FORMULAS.md#profit-and-loss) |
-| [Bakery pricing calculator](templates/bakery-pricing-template.xlsx) | Cost and price of one item from ingredients, time, packaging and overhead. | [How it works](https://papercells.pages.dev/how-to-price-baked-goods) · [formulas](FORMULAS.md#bakery-pricing-calculator) |
+| [Invoice tracker](guides/invoice-tracker-google-sheets.md) | See which invoices are paid, part paid or overdue, and what each customer owes. | [.xlsx](templates/invoice-tracker-template.xlsx) |
+| [Profit and loss](guides/profit-and-loss-google-sheets.md) | Turn a simple log into a monthly profit and loss statement. | [.xlsx](templates/profit-and-loss-template.xlsx) |
+| [Bakery pricing calculator](guides/home-bakery-pricing-calculator-google-sheets.md) | Cost and price of one item from ingredients, time, packaging and overhead. | [.xlsx](templates/bakery-pricing-template.xlsx) |
 
 ### Landlords
 
-| Template | What it does | Guide |
+| Template | What it does | Download |
 | --- | --- | --- |
-| [Rent payment tracker](templates/rent-payment-tracker-template.xlsx) | Who has paid, who is late and what each tenant still owes, month by month. | [How it works](https://papercells.pages.dev/rent-payment-tracker-google-sheets) · [formulas](FORMULAS.md#rent-payment-tracker) |
-| [Rental property income and expenses](templates/rental-property-template.xlsx) | Income, expenses and cash flow for each property and each month. | [How it works](https://papercells.pages.dev/rental-property-income-expense-spreadsheet) · [formulas](FORMULAS.md#rental-property-income-and-expenses) |
+| [Rent payment tracker](guides/rent-payment-tracker-google-sheets.md) | Who has paid, who is late and what each tenant still owes, month by month. | [.xlsx](templates/rent-payment-tracker-template.xlsx) |
+| [Rental property income and expenses](guides/rental-property-income-expense-google-sheets.md) | Income, expenses and cash flow for each property and each month. | [.xlsx](templates/rental-property-template.xlsx) |
 
 ## How to use a template
 
@@ -42,7 +42,7 @@ Twelve spreadsheet templates with plain formulas: no macros, no scripts, no sign
 
 ## How the formulas work
 
-[FORMULAS.md](FORMULAS.md) lists the formulas of every template, column by column. It is handy if you want to build your own version.
+Each template has its own page in this repository. Click its name in the tables above for common questions, formulas you can add, and every formula in the file, column by column.
 
 ![Grocery list built from a weekly meal plan](images/grocery-list.png)
 
