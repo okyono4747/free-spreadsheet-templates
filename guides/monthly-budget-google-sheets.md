@@ -65,6 +65,6 @@ The first formula of each block, with the cells it fills. When you copy it down 
 - [Biweekly paycheck budget](biweekly-paycheck-budget-google-sheets.md)
 - [Debt payoff: snowball and avalanche](debt-snowball-avalanche-spreadsheet.md)
 - [Meal plan and grocery list](meal-plan-grocery-list-google-sheets.md)
-- [All 12 templates](../README.md)
+- [All 15 templates](../README.md)
 
 Made by [PaperCells](https://papercells.pages.dev), with the help of AI tools. Free to use and change, not to resell. General information only, not financial, tax or legal advice.

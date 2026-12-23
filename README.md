@@ -1,6 +1,6 @@
 # Free Google Sheets and Excel templates
 
-Twelve spreadsheet templates with plain formulas: no macros, no scripts, no sign-up. Every formula is visible and you can change it. They work in Google Sheets and Excel.
+Fifteen spreadsheet templates with plain formulas: no macros, no scripts, no sign-up. Every formula is visible and you can change it. They work in Google Sheets and Excel.
 
 ![Monthly budget template in Google Sheets](images/monthly-budget.png)
 
@@ -14,6 +14,7 @@ Twelve spreadsheet templates with plain formulas: no macros, no scripts, no sign
 | [Biweekly paycheck budget](guides/biweekly-paycheck-budget-google-sheets.md) | See which paycheck covers which bill, and which months have three paychecks. | [.xlsx](templates/biweekly-paycheck-template.xlsx) |
 | [Debt payoff: snowball and avalanche](guides/debt-snowball-avalanche-spreadsheet.md) | Compare two ways to pay off up to four debts, month by month. | [.xlsx](templates/debt-payoff-template.xlsx) |
 | [Wedding budget](guides/wedding-budget-google-sheets.md) | Split a total over nine categories and track what each supplier is still owed. | [.xlsx](templates/wedding-budget-template.xlsx) |
+| [Wedding checklist](guides/wedding-planning-checklist-google-sheets.md) | 46 tasks with dates counted back from your wedding day, also when you have less than a year. | [.xlsx](templates/wedding-checklist-template.xlsx) |
 | [Home renovation budget](guides/home-renovation-budget-google-sheets.md) | Jobs, quotes, extras and contractor payments, with what is overdue or due soon. | [.xlsx](templates/home-renovation-budget-template.xlsx) |
 
 ### Small business
@@ -23,12 +24,14 @@ Twelve spreadsheet templates with plain formulas: no macros, no scripts, no sign
 | [Invoice tracker](guides/invoice-tracker-google-sheets.md) | See which invoices are paid, part paid or overdue, and what each customer owes. | [.xlsx](templates/invoice-tracker-template.xlsx) |
 | [Profit and loss](guides/profit-and-loss-google-sheets.md) | Turn a simple log into a monthly profit and loss statement. | [.xlsx](templates/profit-and-loss-template.xlsx) |
 | [Bakery pricing calculator](guides/home-bakery-pricing-calculator-google-sheets.md) | Cost and price of one item from ingredients, time, packaging and overhead. | [.xlsx](templates/bakery-pricing-template.xlsx) |
+| [Food cost calculator](guides/food-cost-calculator-google-sheets.md) | Cost of one serving, food cost percentage and menu price, plus food cost by month. | [.xlsx](templates/food-cost-template.xlsx) |
 
 ### Landlords
 
 | Template | What it does | Download |
 | --- | --- | --- |
 | [Rent payment tracker](guides/rent-payment-tracker-google-sheets.md) | Who has paid, who is late and what each tenant still owes, month by month. | [.xlsx](templates/rent-payment-tracker-template.xlsx) |
+| [Rent receipt](guides/rent-receipt-template-google-sheets.md) | One row per payment, and a receipt that fills in when you choose its number. Blank ones to print, too. | [.xlsx](templates/rent-receipt-template.xlsx) |
 | [Rental property income and expenses](guides/rental-property-income-expense-google-sheets.md) | Income, expenses and cash flow for each property and each month. | [.xlsx](templates/rental-property-template.xlsx) |
 
 ## How to use a template

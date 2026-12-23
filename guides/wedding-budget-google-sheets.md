@@ -58,8 +58,8 @@ The first formula of each block, with the cells it fills. When you copy it down 
 
 ## Related templates
 
+- [Wedding checklist](wedding-planning-checklist-google-sheets.md)
 - [Monthly budget](monthly-budget-google-sheets.md)
-- [Home renovation budget](home-renovation-budget-google-sheets.md)
-- [All 12 templates](../README.md)
+- [All 15 templates](../README.md)
 
 Made by [PaperCells](https://papercells.pages.dev), with the help of AI tools. Free to use and change, not to resell. General information only, not financial, tax or legal advice.

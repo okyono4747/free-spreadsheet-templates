@@ -71,6 +71,6 @@ The first formula of each block, with the cells it fills. When you copy it down 
 
 - [Rent payment tracker](rent-payment-tracker-google-sheets.md)
 - [Profit and loss](profit-and-loss-google-sheets.md)
-- [All 12 templates](../README.md)
+- [All 15 templates](../README.md)
 
 Made by [PaperCells](https://papercells.pages.dev), with the help of AI tools. Free to use and change, not to resell. General information only, not financial, tax or legal advice.
