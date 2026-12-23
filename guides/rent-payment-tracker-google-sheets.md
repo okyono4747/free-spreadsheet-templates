@@ -1,6 +1,6 @@
-# Rent payment tracker template for Google Sheets and Excel
+# Rent ledger and payment tracker template for Google Sheets and Excel
 
-For landlords with up to 20 tenants. Log each payment once. Every tenant gets a row with Paid, Part, Late or Due for each month, and the amount still owed.
+For landlords with up to 20 tenants. Log each payment once. Every tenant gets a row with Paid, Part, Late or Due for each month, the amount still owed, and a rent ledger you can print.
 
 **[Download the free template (.xlsx)](../templates/rent-payment-tracker-template.xlsx)** · no macros, no sign-up · [Step-by-step guide with examples](https://papercells.pages.dev/rent-payment-tracker-google-sheets)
 
@@ -17,6 +17,10 @@ For landlords with up to 20 tenants. Log each payment once. Every tenant gets a 
 ### A tenant paid only part of the rent
 
 Log what came in. The money covers the oldest unpaid month first, and the month that is partly covered shows Part.
+
+### A tenant asks how the balance was reached
+
+Choose the tenant in B1 on the Ledger tab. It lists rent charged, money received and the balance for every month so far. Rent is charged there on the 1st, so until the due day it can show one more month than Still owed.
 
 ### A tenant moved in in the middle of a month
 
@@ -60,6 +64,18 @@ The first formula of each block, with the cells it fills. When you copy it down 
 | K4:U4 |  | `=EDATE(J4,1)` |
 | W4:AH4 | Unpaid rent up to each month (nothing to type here) | `=J4` |
 | W5:AH24 | Unpaid rent up to each month (nothing to type here) | `=IF(OR($A5="",$D5=""),"",IF(OR(EOMONTH(J$4,0)<$D5,AND($E5<>"",J$4>$E5)),"-",ROUND($F5+$B5*(12*(YEAR(J$4)-YEAR($D5))+MONTH(J$4)-MONTH($D5)+1)-$H5,2)))` |
+
+**Ledger** tab
+
+| Cells | Heading | Formula |
+| --- | --- | --- |
+| A5 | Month | `=IF(B1="","",IF(N(INDEX(Rent!$D$5:$D$44,MATCH($B$1,Rent!$A$5:$A$44,0)))=0,"",IF(EOMONTH(INDEX(Rent!$D$5:$D$44,MATCH($B$1,Rent!$A$5:$A$44,0)),-1)+1>$B$3,"",EOMONTH(INDEX(Rent!$D$5:$D$44,MATCH($B$1,Rent!$A$5:$A$44,0)),-1)+1)))` |
+| A6:A64 | Month | `=IF(A5="","",IF(EDATE(A5,1)>$B$3,"",EDATE(A5,1)))` |
+| B2 | Owed before | `=IF(B1="","",N(INDEX(Rent!$F$5:$F$44,MATCH($B$1,Rent!$A$5:$A$44,0))))` |
+| B3 | Show months up to | `=MAX(TODAY(),MAX(Payments!$A:$A))` |
+| B5:B64 | Rent charged | `=IF(A5="","",IF(AND(N(INDEX(Rent!$E$5:$E$44,MATCH($B$1,Rent!$A$5:$A$44,0)))>0,A5>N(INDEX(Rent!$E$5:$E$44,MATCH($B$1,Rent!$A$5:$A$44,0)))),0,INDEX(Rent!$B$5:$B$44,MATCH($B$1,Rent!$A$5:$A$44,0))))` |
+| C5:C64 | Received | `=IF(A5="","",SUMIFS(Payments!$C:$C,Payments!$B:$B,$B$1,Payments!$A:$A,"<"&EDATE(A5,1))-SUM(C$4:C4))` |
+| D5:D64 | Balance | `=IF(A5="","",ROUND($B$2+SUM(B$5:B5)-SUM(C$5:C5),2))` |
 
 ## Related templates
 
