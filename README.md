@@ -36,7 +36,7 @@ Fifteen spreadsheet templates with plain formulas: no macros, no scripts, no sig
 
 ## How to use a template
 
-**Google Sheets:** download the file, open a blank spreadsheet, then choose File > Import > Upload. Twelve of the templates (all except the wedding checklist, the food cost calculator and the rent receipt) are also in our [free add-on for Google Sheets](https://workspace.google.com/marketplace/app/papercells_habit_and_budget_templates/742466849081), which adds them to the spreadsheet you have open. **Excel:** download the file and open it.
+**Google Sheets:** download the file, open a blank spreadsheet, then choose File > Import > Upload. All fifteen templates are also in our [free add-on for Google Sheets](https://workspace.google.com/marketplace/app/papercells_habit_and_budget_templates/742466849081), which adds them to the spreadsheet you have open. **Excel:** download the file and open it.
 
 - Type only in the sand-colored cells. The other cells are formulas.
 - The numbers and names inside are made-up examples. Clear them first.
